@@ -19,7 +19,7 @@ def main():
     while True:
         for event in pg.event.get():
             if event.type == pg.QUIT: return
-
+        koukaton_rct.move_ip(-1,0)
         key_lst = pg.key.get_pressed()
         #print(key_list)
         if key_lst[pg.K_UP]:  # 上矢印キーが押されていたら
