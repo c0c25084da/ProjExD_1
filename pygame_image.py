@@ -29,7 +29,7 @@ def main():
         if key_lst[pg.K_LEFT]:  # 左矢印キーが押されていたら
             koukaton_rct.move_ip(-1, 0)
         if key_lst[pg.K_RIGHT]:  # 右矢印キーが押されていたら
-            koukaton_rct.move_ip(+1, 0)
+            koukaton_rct.move_ip(+2, 0)
         
         
         x = tmr%3200
