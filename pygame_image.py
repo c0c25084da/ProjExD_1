@@ -21,6 +21,7 @@ def main():
         x = tmr 
         screen.blit(bg_img, [-tmr, 0])
         screen.blit(bg_img2, [-x+1600,0])#練習７
+        screen.blit(bg_img,[-x+3200,0])#練習９
         screen.blit(koukaton_img, [300, 200])#練習４
         pg.display.update()
         tmr += 1        
