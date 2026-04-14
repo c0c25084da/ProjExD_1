@@ -19,19 +19,21 @@ def main():
     while True:
         for event in pg.event.get():
             if event.type == pg.QUIT: return
-        koukaton_rct.move_ip(-1,0)
         key_lst = pg.key.get_pressed()
+       
+        move_x, move_y = -1, 0
         #print(key_list)
         if key_lst[pg.K_UP]:  # 上矢印キーが押されていたら
-            koukaton_rct.move_ip(0, -1)
+            move_y = -1
         if key_lst[pg.K_DOWN]:  # 下矢印キーが押されていたら
-            koukaton_rct.move_ip(0, +1)
+            move_y = +1
         if key_lst[pg.K_LEFT]:  # 左矢印キーが押されていたら
-            koukaton_rct.move_ip(-1, 0)
+            move_x = -1
         if key_lst[pg.K_RIGHT]:  # 右矢印キーが押されていたら
-            koukaton_rct.move_ip(+2, 0)
+            move_x = +2
         
-        
+        koukaton_rct.move_ip(move_x, move_y)
+
         x = tmr%3200
         screen.blit(bg_img, [-tmr, 0])
         screen.blit(bg_img2, [-x+1600,0])#練習７
